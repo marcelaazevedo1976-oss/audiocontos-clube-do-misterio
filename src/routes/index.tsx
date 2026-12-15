@@ -361,7 +361,7 @@ function AudioContos() {
                                 }
                               }
                             }}
-                            className="mt-3 flex w-full flex-wrap justify-center items-center gap-2 rounded-md border border-gold/60 px-4 py-3 font-typewriter text-xs tracking-[0.15em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10"
+                            className="mt-3 flex min-h-[52px] w-full flex-wrap justify-center items-center gap-2 rounded-md border border-gold/60 px-4 py-3 font-typewriter text-xs tracking-[0.15em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10"
                           >
                             {estaAberto
                               ? <ChevronUp className="h-3.5 w-3.5" />
@@ -374,7 +374,7 @@ function AudioContos() {
                             )}
                           </button>
                         ) : (
-                          <div className="mt-3 flex w-full items-center justify-center gap-2 rounded-md border border-border px-4 py-3 font-typewriter text-xs tracking-[0.15em] text-muted-foreground/50 uppercase cursor-not-allowed">
+                          <div className="mt-3 flex min-h-[52px] w-full items-center justify-center gap-2 rounded-md border border-border px-4 py-3 font-typewriter text-xs tracking-[0.15em] text-muted-foreground/50 uppercase cursor-not-allowed">
                             <Lock className="h-3.5 w-3.5" />
                             Ouvir as Histórias
                           </div>
