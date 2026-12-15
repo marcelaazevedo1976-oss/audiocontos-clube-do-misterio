@@ -31,17 +31,17 @@ export const Route = createFileRoute("/")({
 
 type Historia = { numero: string; titulo: string; src: string };
 const CAPAS_POR_UNIVERSO: Record<string, { p1: string; p2: string; p3: string }> = {
-  sherlock: {
+  "sherlock-01": {
     p1: "/capas/sherlock-pacote-01.jpg",
     p2: "/capas/sherlock-pacote-02.jpg",
     p3: "/capas/sherlock-pacote-03.jpg",
   },
-  padre: {
+  "padre-01": {
     p1: "/capas/padre-pacote-01.jpg",
     p2: "/capas/padre-pacote-02.jpg",
     p3: "/capas/padre-pacote-03.jpg",
   },
-  rainha: {
+  "rainha-01": {
     p1: "/capas/rainha-pacote-01.jpg",
     p2: "/capas/rainha-pacote-02.jpg",
     p3: "/capas/rainha-pacote-03.jpg",
