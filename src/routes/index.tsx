@@ -30,6 +30,24 @@ export const Route = createFileRoute("/")({
 ---------------------------------------------------------------- */
 
 type Historia = { numero: string; titulo: string; src: string };
+const CAPAS_POR_UNIVERSO: Record<string, { p1: string; p2: string; p3: string }> = {
+  sherlock: {
+    p1: "/capas/sherlock-pacote-01.jpg",
+    p2: "/capas/sherlock-pacote-02.jpg",
+    p3: "/capas/sherlock-pacote-03.jpg",
+  },
+  padre: {
+    p1: "/capas/padre-pacote-01.jpg",
+    p2: "/capas/padre-pacote-02.jpg",
+    p3: "/capas/padre-pacote-03.jpg",
+  },
+  rainha: {
+    p1: "/capas/rainha-pacote-01.jpg",
+    p2: "/capas/rainha-pacote-02.jpg",
+    p3: "/capas/rainha-pacote-03.jpg",
+  },
+};
+
 type Pacote = {
   id: string;
   numero: string;
@@ -279,55 +297,55 @@ function AudioContos() {
                 return (
                   <div key={pacote.id} className="surface-panel overflow-hidden rounded-lg">
 
-                    {/* Cabecalho do pacote com imagem */}
-                    <div className="flex gap-4 border-b border-border p-5 sm:p-6">
+                    {/* Cabecalho do pacote com abas e capa grande */}
+                    <div className="flex flex-col items-center border-b border-border p-5 sm:p-6">
+                      {/* Abas PACOTE 01 | PACOTE 02 | PACOTE 03 */}
+                      <div className="mb-4 flex items-center justify-center gap-2">
+                        <button
+                          type="button"
+                          className="rounded border border-gold bg-gold/15 px-3 py-1.5 font-typewriter text-[10px] tracking-[0.2em] text-gold uppercase"
+                        >
+                          PACOTE 01
+                        </button>
+                        <button
+                          type="button"
+                          disabled
+                          className="rounded border border-border/60 bg-transparent px-3 py-1.5 font-typewriter text-[10px] tracking-[0.2em] text-muted-foreground/45 uppercase cursor-not-allowed"
+                        >
+                          PACOTE 02
+                        </button>
+                        <button
+                          type="button"
+                          disabled
+                          className="rounded border border-border/60 bg-transparent px-3 py-1.5 font-typewriter text-[10px] tracking-[0.2em] text-muted-foreground/45 uppercase cursor-not-allowed"
+                        >
+                          PACOTE 03
+                        </button>
+                      </div>
 
-                      {/* Thumbnail quadrado + status abaixo */}
-                      <div className="flex shrink-0 flex-col items-center gap-2">
-                        <div className="h-24 w-24 overflow-hidden rounded-md">
-                          {pacote.imagem ? (
-                            <img
-                              src={pacote.imagem}
-                              alt={pacote.titulo}
-                              className="h-full w-full object-cover object-center"
-                            />
-                          ) : (
-                            <div className="flex h-full w-full items-center justify-center bg-[var(--ink-deep)]">
-                              <Headphones className="h-8 w-8 text-gold/30" strokeWidth={1.2} />
-                            </div>
-                          )}
-                        </div>
+                      {/* Capa grande centralizada + Preço + Lingueta */}
+                      <div className="flex w-full max-w-[380px] flex-col items-center">
+                        <img
+                          src={CAPAS_POR_UNIVERSO[pacote.id]?.p1 || pacote.imagem}
+                          alt={pacote.titulo}
+                          className="w-full h-auto rounded-lg border border-gold/40 shadow-2xl object-contain"
+                        />
 
-                        {/* TODO Firebase: trocar !pacote.disponivel por !usuarioTemAcesso(pacote.id) */}
+                        <p className="mt-4 text-center font-display text-2xl font-semibold text-gold">
+                          {pacote.preco}
+                          <span className="ml-2 font-typewriter text-xs text-muted-foreground normal-case font-normal">
+                            • 1 real por história
+                          </span>
+                        </p>
+
                         {!pacote.disponivel && (
-                          <div className="flex flex-col items-center gap-0.5">
-                            <Lock className="h-3.5 w-3.5 text-muted-foreground/50" strokeWidth={1.5} />
-                            <span className="font-typewriter text-[9px] tracking-[0.15em] text-muted-foreground/50 uppercase">
+                          <div className="mt-2 flex items-center justify-center gap-1.5 text-muted-foreground/60">
+                            <Lock className="h-3.5 w-3.5" strokeWidth={1.5} />
+                            <span className="font-typewriter text-xs tracking-[0.2em] uppercase">
                               Em breve
                             </span>
                           </div>
                         )}
-                      </div>
-
-                      {/* Info + toggle */}
-                      <div className="flex flex-1 flex-col justify-between gap-3 min-w-0">
-                        <div>
-                          <p className="font-typewriter text-[10px] tracking-[0.25em] text-gold uppercase">
-                            {pacote.numero}
-                          </p>
-                          <h3 className="mt-1 font-display text-xl font-semibold tracking-[0.08em] text-champagne uppercase sm:text-2xl">
-                            {pacote.titulo}
-                          </h3>
-                          <p className="mt-1 text-sm text-muted-foreground">
-                            {pacote.subtitulo}
-                          </p>
-                          <p className="mt-2 font-display text-xl font-semibold text-gold">
-                            {pacote.preco}
-                            <span className="ml-2 font-typewriter text-xs text-muted-foreground normal-case font-normal">
-                              • 1 real por história
-                            </span>
-                          </p>
-                        </div>
 
                         {pacote.disponivel ? (
                           <button
@@ -343,7 +361,7 @@ function AudioContos() {
                                 }
                               }
                             }}
-                            className="flex w-full sm:w-fit flex-wrap justify-center items-center gap-2 rounded-md border border-gold/60 px-4 py-3 sm:py-2 font-typewriter text-xs tracking-[0.15em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10"
+                            className="mt-3 flex w-full flex-wrap justify-center items-center gap-2 rounded-md border border-gold/60 px-4 py-3 font-typewriter text-xs tracking-[0.15em] text-gold uppercase transition-colors hover:border-gold hover:bg-gold/10"
                           >
                             {estaAberto
                               ? <ChevronUp className="h-3.5 w-3.5" />
@@ -356,9 +374,9 @@ function AudioContos() {
                             )}
                           </button>
                         ) : (
-                          <div className="flex w-fit items-center gap-2 rounded-md border border-border px-4 py-2 font-typewriter text-xs tracking-[0.15em] text-muted-foreground/50 uppercase cursor-not-allowed">
+                          <div className="mt-3 flex w-full items-center justify-center gap-2 rounded-md border border-border px-4 py-3 font-typewriter text-xs tracking-[0.15em] text-muted-foreground/50 uppercase cursor-not-allowed">
                             <Lock className="h-3.5 w-3.5" />
-                            Em breve
+                            Ouvir as Histórias
                           </div>
                         )}
                       </div>
