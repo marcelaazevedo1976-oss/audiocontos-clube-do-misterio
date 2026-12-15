@@ -167,13 +167,16 @@ export default function AmbientMixer() {
             background: Object.values(playing).some(v => v) ? '#d4af37' : '#1e293b',
             color: Object.values(playing).some(v => v) ? '#000' : '#d4af37',
             border: '2px solid #d4af37',
-            borderRadius: '50%', width: '55px', height: '55px',
-            display: 'flex', justifyContent: 'center', alignItems: 'center',
+            borderRadius: '9999px', padding: '10px 16px',
+            display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '8px',
             cursor: 'pointer', boxShadow: '0 5px 20px rgba(0,0,0,0.5)',
-            transition: 'all 0.3s'
+            transition: 'all 0.3s', position: 'relative',
+            fontWeight: 'bold', fontSize: '0.85rem', letterSpacing: '0.5px'
           }}
+          title="Mesa de Som"
         >
-          <Sliders size={24} />
+          <span style={{ fontSize: '1.25rem', lineHeight: 1 }}>𝄞</span>
+          <span>Mesa de Som</span>
           {Object.values(playing).some(v => v) && (
             <span style={{ position: 'absolute', top: -2, right: -2, background: '#ef4444', width: '12px', height: '12px', borderRadius: '50%', border: '2px solid #000' }} />
           )}
