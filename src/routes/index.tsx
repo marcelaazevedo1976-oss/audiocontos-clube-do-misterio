@@ -73,26 +73,26 @@ const UNIVERSOS: Universo[] = [
         disponivel: true,
         preco: "R$ 19,90",
         historias: [
-          { numero: "I",    titulo: "O Colecionador de Silêncios",        src: "https://www.dropbox.com/scl/fi/767ggyq9kzuae9nw21wgs/01-O-COLECIONADOR-DE-SIL-NCIOS.MP3?rlkey=atwlbbb9zqmxebvf1rb8pxu9f&st=mn7rwt7x&raw=1" },
-          { numero: "II",   titulo: "A Casa de Bonecas de Belgravia",       src: "https://www.dropbox.com/scl/fi/0nel6kvp7zm3ivzth1cgw/02-A-CASA-DE-BONECAS-DE-BELGRAVIA.MP3?rlkey=hyn9bcx21d6sbmrpsnrde4nld&st=d9yncprp&raw=1" },
-          { numero: "III",  titulo: "O Relojoeiro de Whitechapel",                 src: "https://www.dropbox.com/scl/fi/fpxx2iqq23141726kgbny/3-O-RELOJOEIRO-DE-WHITECHAPEL.MP3?rlkey=1capsv6msidcxgz6r5bzkiaex&st=yq99vm69&raw=1" },
-          { numero: "IV",   titulo: "A Criança que Não Existia",              src: "https://www.dropbox.com/scl/fi/v36tqwjtsuv9wzvxwayja/4-A-CRIAN-A-QUE-N-O-EXISTIA.MP3?rlkey=n9j0eo7oxwo81lt4khaeei2rz&st=fv46j96c&raw=1" },
-          { numero: "V",    titulo: "O Quarto da Senhora de Preto",         src: "https://www.dropbox.com/scl/fi/ai79mt9t5583alztqfuk9/5-O-QUARTO-DA-SENHORA-DE-PRETO.MP3?rlkey=9y8smgplu7az6x9pcg550khzp&st=0okt9xe8&raw=1" },
-          { numero: "VI",   titulo: "As Rosas da Casa Morta",               src: "https://www.dropbox.com/scl/fi/mk50ryn77ima68geo5ky5/6-AS-ROSAS-DA-CASA-MORTA.MP3?rlkey=yex8v51uyao83o1idf42nhtyf&st=xynmisuq&raw=1" },
-          { numero: "VII",  titulo: "O Homem da Janela Iluminada",          src: "https://www.dropbox.com/scl/fi/o4ip1u8iiyaxr2o0550po/7-O-HOMEM-DA-JANELA-ILUMINADA.MP3?rlkey=gvd0nwj4y08v6g046uwiz26kh&st=epis7myy&raw=1" },
-          { numero: "VIII", titulo: "A Noiva do Lago Sombrio",              src: "https://www.dropbox.com/scl/fi/jy655qb5mzyyn3275xfgp/8-A-NOIVA-DO-LAGO-SOMBRIO.MP3?rlkey=6lvaqbe56ntkoetjtjgp61l2n&st=fgwtga4p&raw=1" },
-          { numero: "IX",   titulo: "O Trem que Parou na Neve",             src: "https://www.dropbox.com/scl/fi/nicnpdy4bllyj2btoukdx/9-O-TREM-QUE-PAROU-NA-NEVE.MP3?rlkey=tona9ysncd8z4tj1jwycffk60&st=5zv19m9q&raw=1" },
-          { numero: "X",    titulo: "O Relógio que Marcava Mortes",          src: "https://www.dropbox.com/scl/fi/5dqms1qo3b9jd8qj30g9b/10-0-REL-GIO-QUE-MARCAVA-MORTES.MP3?rlkey=qkrhurx97uefmemm4819h4m5b&st=77wrzknl&raw=1" },
-          { numero: "XI",   titulo: "A Viúva do Teatro de Cinzas",           src: "" },
-          { numero: "XII",  titulo: "A Estrada dos Corvos Brancos",         src: "" },
-          { numero: "XIII", titulo: "A Última Fotografia de Mayfair",        src: "" },
-          { numero: "XIV",  titulo: "O Jardim das Estátuas Cobertas",        src: "" },
-          { numero: "XV",   titulo: "A Dama do Quarto Número Sete",          src: "" },
-          { numero: "XVI",  titulo: "O Navio no Rio de Névoa",               src: "" },
-          { numero: "XVII", titulo: "O Perfume da Dama de Marfim",          src: "" },
-          { numero: "XVIII",titulo: "A Colheita de Inverno",                src: "" },
-          { numero: "XIX",  titulo: "O Último Caso do Espelho Partido",      src: "" },
-          { numero: "XX",   titulo: "A Carta Dentro da Bíblia",              src: "" },
+          { numero: "I",    titulo: "O Colecionador de Silêncios",           src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/01%20O%20COLECIONADOR%20DE%20SIL%C3%8ANCIOS.MP3" },
+          { numero: "II",   titulo: "A Casa de Bonecas de Belgravia",        src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/02%20A%20CASA%20DE%20BONECAS%20DE%20BELGRAVIA.MP3" },
+          { numero: "III",  titulo: "O Pianista Sem Rosto",                  src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/03%20O%20PIANISTA%20SEM%20ROSTO.MP3" },
+          { numero: "IV",   titulo: "A Dama que Não Existia",                src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/04%20A%20DAMA%20QUE%20N%C3%83O%20EXISTIA.MP3" },
+          { numero: "V",    titulo: "O Quarto da Senhora de Preto",          src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/05%20O%20QUARTO%20DA%20SENHORA%20DE%20PRETO.MP3" },
+          { numero: "VI",   titulo: "As Rosas da Casa Morta",                src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/06%20AS%20ROSAS%20DA%20CASA%20MORTA.MP3" },
+          { numero: "VII",  titulo: "O Homem da Janela Iluminada",           src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/07%200%20HOME%20DA%20JANELA%20ILUMINADA.MP3" },
+          { numero: "VIII", titulo: "O Mistério das Cartas de Marfim",       src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/08%20O%20MIST%C3%89RIO%20DAS%20CARTAS%20DE%20MARFIM.MP3" },
+          { numero: "IX",   titulo: "O Enigma do Expresso das Onze",         src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/09%20O%20ENIGMA%20DO%20EXPRESSO%20DAS%20ONZE.MP3" },
+          { numero: "X",    titulo: "O Relógio que Marcava Mortes",          src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/10%20O%20REL%C3%93GIO%20QUE%20MARCAVA%20MORTES.MP3" },
+          { numero: "XI",   titulo: "O Segredo da Biblioteca de Inverno",    src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/11%20O%20SEGREDO%20DA%20BIBLIOTECA%20DE%20INVERNO.MP3" },
+          { numero: "XII",  titulo: "O Navio no Rio de Névoa",               src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/12%20O%20NAVIO%20NO%20RIO%20DE%20N%C3%89VOA.MP3" },
+          { numero: "XIII", titulo: "O Perfume da Dama de Marfim",           src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/13%20O%20PERFUME%20DA%20DAMA%20DE%20MARFIM.MP3" },
+          { numero: "XIV",  titulo: "O Jardim das Estátuas Cobertas",        src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/14%20O%20JARDIM%20DAS%20EST%C3%81TUAS%20COBERTAS.MP3" },
+          { numero: "XV",   titulo: "A Dama do Quarto Número Sete",          src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/15%20A%20DAMA%20DO%20QUARTO%20NUMERO%20SETE.MP3" },
+          { numero: "XVI",  titulo: "O Enigma das Sete Pérolas",             src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/16%20O%20ENIGMA%20DAS%20SETE%20P%C3%89ROLAS.MP3" },
+          { numero: "XVII", titulo: "O Último Retrato do Senhor Ashcombe",   src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/17%20O%20ULTIMO%20RETRATO%20DO%20SENHOR%20ASHCOMBE.MP3" },
+          { numero: "XVIII",titulo: "A Estrela Desaparecida de Greenwich",   src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/18%20A%20ESTRELA%20DESPARECIDA%20DE%20GREENWICH.MP3" },
+          { numero: "XIX",  titulo: "O Mistério da Tapeçaria Azul",          src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/19%20O%20MIST%C3%89RIO%20DA%20TAPE%C3%87ARIA%20AZUL.MP3" },
+          { numero: "XX",   titulo: "A Última Carta de Baker Street",        src: "https://pub-74aac1df6f444bbc80945946f1daf5ec.r2.dev/20%20A%20ULTIMA%20CARTA%20DE%20BAKER%20STREET.MP3" },
         ],
       },
     ],
@@ -498,7 +498,39 @@ function AudioContos() {
             </p>
           </div>
         </div>
-      </div>  {currentUser && <AmbientMixer />}
+      </div>
+
+      {/* BOTÕES DE REDES SOCIAIS (RODAPÉ) */}
+      <div className="mx-auto mt-6 mb-4 flex w-full max-w-md flex-col items-center gap-4 px-2 pb-24">
+        <a
+          href="https://www.youtube.com/@CineTravesseiro"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block w-full transition-transform hover:scale-[1.02]"
+          aria-label="Visite o Cine Travesseiro"
+        >
+          <img
+            src="/botoes/btn-cine-travesseiro.jpg"
+            alt="Visite o Cine Travesseiro"
+            className="w-full h-auto rounded-2xl shadow-xl"
+          />
+        </a>
+        <a
+          href="https://instagram.com/clubedomisterio.oficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block w-full transition-transform hover:scale-[1.02]"
+          aria-label="Siga nosso Instagram"
+        >
+          <img
+            src="/botoes/btn-instagram.jpg"
+            alt="Siga nosso Instagram"
+            className="w-full h-auto rounded-2xl shadow-xl"
+          />
+        </a>
+      </div>
+
+      {currentUser && <AmbientMixer />}
       </PageShell>
   );
 }
